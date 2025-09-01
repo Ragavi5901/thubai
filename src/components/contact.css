@@ -1,0 +1,15 @@
+.contact-section {
+  position: relative;
+  width: 100%;
+  max-width: 48rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgb(34 211 238);
+  padding: 2rem;
+  background-color: white; /* optional */
+  background-image: 
+    linear-gradient(to bottom right, rgba(236, 254, 255, 0.9), rgba(239, 246, 255, 0.9)),
+    url("/image/contactBG.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}

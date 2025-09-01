@@ -1,0 +1,14 @@
+/* Force iPad Pro (1024x1366) into Mobile mode */
+@media only screen 
+  and (min-device-width: 1024px) 
+  and (max-device-width: 1366px) 
+  and (-webkit-min-device-pixel-ratio: 2) {
+
+  .force-mobile {
+    display: block !important;
+  }
+
+  .force-desktop {
+    display: hidden !important;
+  }
+}
